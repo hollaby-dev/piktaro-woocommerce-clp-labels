@@ -4,6 +4,36 @@ CLP hazard pictograms, signal word and statements on the product page, in the la
 
 This is the free edition of [Piktaro](https://hollaby.com/piktaro/), the WooCommerce plugin by [Hollaby](https://hollaby.com/), exactly as it is packaged for each release.
 
+[Auf Deutsch](#auf-deutsch) · [En français](#en-français)
+
+## Auf Deutsch
+
+Mit der kostenlosen Ausgabe von Piktaro zeigt Ihr WooCommerce-Shop die CLP-Kennzeichnung gefährlicher Gemische auf der Produktseite, wie die CLP-Verordnung es für Online-Angebote verlangt: Piktogramme, Signalwort, H-, EUH- und P-Sätze, UFI und Lieferant. Typische Produkte: Duftkerzen, ätherische Öle, Reinigungsmittel, Farben, Klebstoffe.
+
+Sie geben die Codes aus Abschnitt 2 des Sicherheitsdatenblatts ein, Piktaro setzt die amtlichen Texte ein, in den Amtssprachen des Lieferlands oder in den Sprachen, die Sie festlegen. Piktaro übernimmt die Einstufung des Datenblatts und stuft selbst nichts ein. Die Verwaltung ist auf Deutsch und Englisch.
+
+* [CLP-Kennzeichnung von Duftkerzen](https://hollaby.com/piktaro/de/duftkerzen-clp-kennzeichnung/)
+* [Artikel 48a für Onlineshops](https://hollaby.com/piktaro/de/clp-artikel-48a-onlineshops/)
+* [Gefahrenhinweise (H-Sätze)](https://hollaby.com/piktaro/de/gefahrenhinweise/)
+* [Sprachen des Etiketts](https://hollaby.com/piktaro/de/etikett-sprachen/)
+* [Hilfe](https://hollaby.com/piktaro/de/help/)
+
+Fragen: piktaro@hollaby.com, wir antworten auf Deutsch.
+
+## En français
+
+La version gratuite de Piktaro affiche sur la fiche produit de votre boutique WooCommerce les éléments d'étiquetage CLP d'un mélange dangereux, comme le règlement CLP le demande pour une offre en ligne : pictogrammes, mention d'avertissement, mentions H, EUH et P, UFI et fournisseur. Produits typiques : bougies parfumées, huiles essentielles, produits d'entretien, peintures, colles.
+
+Vous saisissez les codes de la section 2 de la fiche de données de sécurité, Piktaro y met les textes officiels, dans les langues officielles du pays de livraison ou dans celles que vous fixez. Piktaro reprend la classification de la fiche et ne classe rien lui-même. L'administration du plugin est en anglais et en allemand.
+
+* [Étiquette CLP des bougies parfumées](https://hollaby.com/piktaro/fr/bougies-parfumees-etiquette-clp/)
+* [Article 48a pour les boutiques en ligne](https://hollaby.com/piktaro/fr/clp-article-48a-boutiques-en-ligne/)
+* [Mentions de danger (H)](https://hollaby.com/piktaro/fr/mentions-de-danger/)
+* [Langues de l'étiquette](https://hollaby.com/piktaro/fr/langues-etiquette/)
+* [Aide](https://hollaby.com/piktaro/fr/help/)
+
+Questions : piktaro@hollaby.com.
+
 ## What it does
 
 Selling scented candles, essential oils, cleaning products, paints or glues in the EU? The CLP Regulation asks an online offer of a hazardous mixture to show its label elements. Piktaro puts them on the product page of your WooCommerce store.
