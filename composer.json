@@ -1,0 +1,31 @@
+{
+  "name": "hollaby-dev/piktaro-woocommerce-clp-labels",
+  "description": "CLP hazard pictograms, signal word and statements on the product page, in the languages of the delivery country.",
+  "type": "wordpress-plugin",
+  "keywords": [
+    "clp",
+    "hazard label",
+    "ghs",
+    "ufi",
+    "woocommerce",
+    "wordpress"
+  ],
+  "homepage": "https://hollaby.com/piktaro/",
+  "license": "GPL-2.0-or-later",
+  "authors": [
+    {
+      "name": "Hollaby",
+      "homepage": "https://hollaby.com/",
+      "email": "piktaro@hollaby.com"
+    }
+  ],
+  "support": {
+    "email": "piktaro@hollaby.com",
+    "docs": "https://hollaby.com/piktaro/",
+    "source": "https://github.com/hollaby-dev/piktaro-woocommerce-clp-labels"
+  },
+  "require": {
+    "php": ">=7.4",
+    "composer/installers": "^1.0 || ^2.0"
+  }
+}

@@ -1,0 +1,1368 @@
+{
+  "format": 1,
+  "rulesFormat": 1,
+  "obligation": "clp",
+  "sourceHash": "3aa953f9df97e574b42b8d745f4e3128089887bc130896f128850b213c89813c",
+  "rules": [
+    {
+      "id": "eu-clp-art48-publicite-2008",
+      "version": 1,
+      "obligation": "clp",
+      "jurisdiction": "EU",
+      "base": "destination",
+      "channels": [
+        "online",
+        "pos"
+      ],
+      "validFrom": "2009-01-20",
+      "validTo": "2027-12-31",
+      "selection": {
+        "all": [
+          {
+            "attribute": "clp_hazardous",
+            "values": [
+              true
+            ]
+          }
+        ]
+      },
+      "countries": [
+        "AT",
+        "BE",
+        "BG",
+        "HR",
+        "CY",
+        "CZ",
+        "DK",
+        "EE",
+        "FI",
+        "FR",
+        "DE",
+        "GR",
+        "HU",
+        "IE",
+        "IT",
+        "LV",
+        "LT",
+        "LU",
+        "MT",
+        "NL",
+        "PL",
+        "PT",
+        "RO",
+        "SK",
+        "SI",
+        "ES",
+        "SE"
+      ],
+      "productData": [
+        {
+          "attribute": "clp_hazardous",
+          "type": "boolean",
+          "required": true,
+          "source": "merchant"
+        },
+        {
+          "attribute": "clp_pictograms",
+          "type": "list",
+          "required": false,
+          "source": "merchant",
+          "values": [
+            "GHS01",
+            "GHS02",
+            "GHS03",
+            "GHS04",
+            "GHS05",
+            "GHS06",
+            "GHS07",
+            "GHS08",
+            "GHS09"
+          ]
+        },
+        {
+          "attribute": "clp_signal_word",
+          "type": "choice",
+          "required": false,
+          "source": "merchant",
+          "values": [
+            "danger",
+            "attention",
+            "aucune"
+          ]
+        },
+        {
+          "attribute": "clp_hazard_statements",
+          "type": "list",
+          "required": false,
+          "source": "merchant"
+        },
+        {
+          "attribute": "clp_euh_statements",
+          "type": "list",
+          "required": false,
+          "source": "merchant"
+        },
+        {
+          "attribute": "clp_sds_url",
+          "type": "url",
+          "required": false,
+          "source": "manufacturer"
+        }
+      ],
+      "conditions": [
+        {
+          "id": "types-de-danger",
+          "then": [
+            {
+              "attribute": "clp_hazard_statements",
+              "minItems": 1
+            }
+          ],
+          "severity": "refuse",
+          "unless": [
+            {
+              "attribute": "clp_euh_statements",
+              "minItems": 1
+            }
+          ]
+        },
+        {
+          "id": "picto-justifie",
+          "then": [
+            {
+              "attribute": "clp_hazard_statements",
+              "minItems": 1
+            }
+          ],
+          "severity": "refuse",
+          "when": [
+            {
+              "attribute": "clp_pictograms",
+              "minItems": 1
+            }
+          ]
+        }
+      ],
+      "display": {
+        "placements": [
+          "product_page"
+        ],
+        "textRef": "clp-bloc-danger",
+        "languages": {
+          "byCountry": {
+            "AT": {
+              "languages": [
+                "de"
+              ],
+              "choice": "all"
+            },
+            "BE": {
+              "languages": [
+                "fr",
+                "nl",
+                "de"
+              ],
+              "choice": "all"
+            },
+            "BG": {
+              "languages": [
+                "bg"
+              ],
+              "choice": "all"
+            },
+            "HR": {
+              "languages": [
+                "hr"
+              ],
+              "choice": "all"
+            },
+            "CY": {
+              "languages": [
+                "el"
+              ],
+              "choice": "all"
+            },
+            "CZ": {
+              "languages": [
+                "cs"
+              ],
+              "choice": "all"
+            },
+            "DK": {
+              "languages": [
+                "da"
+              ],
+              "choice": "all"
+            },
+            "EE": {
+              "languages": [
+                "et"
+              ],
+              "choice": "all"
+            },
+            "FI": {
+              "languages": [
+                "fi",
+                "sv"
+              ],
+              "choice": "all"
+            },
+            "FR": {
+              "languages": [
+                "fr"
+              ],
+              "choice": "all"
+            },
+            "DE": {
+              "languages": [
+                "de"
+              ],
+              "choice": "all"
+            },
+            "GR": {
+              "languages": [
+                "el"
+              ],
+              "choice": "all"
+            },
+            "HU": {
+              "languages": [
+                "hu"
+              ],
+              "choice": "all"
+            },
+            "IE": {
+              "languages": [
+                "en"
+              ],
+              "choice": "all"
+            },
+            "IT": {
+              "languages": [
+                "it"
+              ],
+              "choice": "all"
+            },
+            "LV": {
+              "languages": [
+                "lv"
+              ],
+              "choice": "all"
+            },
+            "LT": {
+              "languages": [
+                "lt"
+              ],
+              "choice": "all"
+            },
+            "LU": {
+              "languages": [
+                "de",
+                "fr"
+              ],
+              "choice": "one"
+            },
+            "MT": {
+              "languages": [
+                "mt",
+                "en"
+              ],
+              "choice": "all"
+            },
+            "NL": {
+              "languages": [
+                "nl"
+              ],
+              "choice": "all"
+            },
+            "PL": {
+              "languages": [
+                "pl"
+              ],
+              "choice": "all"
+            },
+            "PT": {
+              "languages": [
+                "pt"
+              ],
+              "choice": "all"
+            },
+            "RO": {
+              "languages": [
+                "ro"
+              ],
+              "choice": "all"
+            },
+            "SK": {
+              "languages": [
+                "sk"
+              ],
+              "choice": "all"
+            },
+            "SI": {
+              "languages": [
+                "sl"
+              ],
+              "choice": "all"
+            },
+            "ES": {
+              "languages": [
+                "es"
+              ],
+              "choice": "all"
+            },
+            "SE": {
+              "languages": [
+                "sv"
+              ],
+              "choice": "all"
+            }
+          }
+        }
+      },
+      "meta": {
+        "status": "active",
+        "proof": "P",
+        "source": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32008R1272",
+        "verifiedOn": "2026-11-30",
+        "extraSources": [
+          "https://eur-lex.europa.eu/eli/reg/2025/2439/oj",
+          "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02008R1272-20241210"
+        ]
+      }
+    },
+    {
+      "id": "eu-clp-art48a-offre-distance",
+      "version": 1,
+      "obligation": "clp",
+      "jurisdiction": "EU",
+      "base": "destination",
+      "channels": [
+        "online"
+      ],
+      "validFrom": "2028-01-01",
+      "validTo": null,
+      "selection": {
+        "all": [
+          {
+            "attribute": "clp_hazardous",
+            "values": [
+              true
+            ]
+          }
+        ]
+      },
+      "countries": [
+        "AT",
+        "BE",
+        "BG",
+        "HR",
+        "CY",
+        "CZ",
+        "DK",
+        "EE",
+        "FI",
+        "FR",
+        "DE",
+        "GR",
+        "HU",
+        "IE",
+        "IT",
+        "LV",
+        "LT",
+        "LU",
+        "MT",
+        "NL",
+        "PL",
+        "PT",
+        "RO",
+        "SK",
+        "SI",
+        "ES",
+        "SE"
+      ],
+      "productData": [
+        {
+          "attribute": "clp_hazardous",
+          "type": "boolean",
+          "required": true,
+          "source": "merchant"
+        },
+        {
+          "attribute": "clp_supplier",
+          "type": "text",
+          "required": true,
+          "source": "merchant"
+        },
+        {
+          "attribute": "clp_nominal_quantity",
+          "type": "text",
+          "required": true,
+          "source": "merchant"
+        },
+        {
+          "attribute": "clp_product_identifier",
+          "type": "text",
+          "required": true,
+          "source": "manufacturer"
+        },
+        {
+          "attribute": "clp_pictograms",
+          "type": "list",
+          "required": false,
+          "source": "merchant",
+          "values": [
+            "GHS01",
+            "GHS02",
+            "GHS03",
+            "GHS04",
+            "GHS05",
+            "GHS06",
+            "GHS07",
+            "GHS08",
+            "GHS09"
+          ]
+        },
+        {
+          "attribute": "clp_signal_word",
+          "type": "choice",
+          "required": false,
+          "source": "merchant",
+          "values": [
+            "danger",
+            "attention",
+            "aucune"
+          ]
+        },
+        {
+          "attribute": "clp_hazard_statements",
+          "type": "list",
+          "required": false,
+          "source": "merchant"
+        },
+        {
+          "attribute": "clp_precautionary_statements",
+          "type": "list",
+          "required": false,
+          "source": "merchant"
+        },
+        {
+          "attribute": "clp_euh_statements",
+          "type": "list",
+          "required": false,
+          "source": "merchant"
+        },
+        {
+          "attribute": "clp_ufi",
+          "type": "text",
+          "required": false,
+          "source": "manufacturer"
+        },
+        {
+          "attribute": "clp_sds_url",
+          "type": "url",
+          "required": false,
+          "source": "manufacturer"
+        }
+      ],
+      "conditions": [
+        {
+          "id": "types-de-danger",
+          "then": [
+            {
+              "attribute": "clp_hazard_statements",
+              "minItems": 1
+            }
+          ],
+          "severity": "refuse",
+          "unless": [
+            {
+              "attribute": "clp_euh_statements",
+              "minItems": 1
+            }
+          ]
+        },
+        {
+          "id": "picto-justifie",
+          "then": [
+            {
+              "attribute": "clp_hazard_statements",
+              "minItems": 1
+            }
+          ],
+          "severity": "refuse",
+          "when": [
+            {
+              "attribute": "clp_pictograms",
+              "minItems": 1
+            }
+          ]
+        }
+      ],
+      "display": {
+        "placements": [
+          "product_page"
+        ],
+        "textRef": "clp-bloc-danger",
+        "languages": {
+          "byCountry": {
+            "AT": {
+              "languages": [
+                "de"
+              ],
+              "choice": "all"
+            },
+            "BE": {
+              "languages": [
+                "fr",
+                "nl",
+                "de"
+              ],
+              "choice": "all"
+            },
+            "BG": {
+              "languages": [
+                "bg"
+              ],
+              "choice": "all"
+            },
+            "HR": {
+              "languages": [
+                "hr"
+              ],
+              "choice": "all"
+            },
+            "CY": {
+              "languages": [
+                "el"
+              ],
+              "choice": "all"
+            },
+            "CZ": {
+              "languages": [
+                "cs"
+              ],
+              "choice": "all"
+            },
+            "DK": {
+              "languages": [
+                "da"
+              ],
+              "choice": "all"
+            },
+            "EE": {
+              "languages": [
+                "et"
+              ],
+              "choice": "all"
+            },
+            "FI": {
+              "languages": [
+                "fi",
+                "sv"
+              ],
+              "choice": "all"
+            },
+            "FR": {
+              "languages": [
+                "fr"
+              ],
+              "choice": "all"
+            },
+            "DE": {
+              "languages": [
+                "de"
+              ],
+              "choice": "all"
+            },
+            "GR": {
+              "languages": [
+                "el"
+              ],
+              "choice": "all"
+            },
+            "HU": {
+              "languages": [
+                "hu"
+              ],
+              "choice": "all"
+            },
+            "IE": {
+              "languages": [
+                "en"
+              ],
+              "choice": "all"
+            },
+            "IT": {
+              "languages": [
+                "it"
+              ],
+              "choice": "all"
+            },
+            "LV": {
+              "languages": [
+                "lv"
+              ],
+              "choice": "all"
+            },
+            "LT": {
+              "languages": [
+                "lt"
+              ],
+              "choice": "all"
+            },
+            "LU": {
+              "languages": [
+                "de",
+                "fr"
+              ],
+              "choice": "one"
+            },
+            "MT": {
+              "languages": [
+                "mt",
+                "en"
+              ],
+              "choice": "all"
+            },
+            "NL": {
+              "languages": [
+                "nl"
+              ],
+              "choice": "all"
+            },
+            "PL": {
+              "languages": [
+                "pl"
+              ],
+              "choice": "all"
+            },
+            "PT": {
+              "languages": [
+                "pt"
+              ],
+              "choice": "all"
+            },
+            "RO": {
+              "languages": [
+                "ro"
+              ],
+              "choice": "all"
+            },
+            "SK": {
+              "languages": [
+                "sk"
+              ],
+              "choice": "all"
+            },
+            "SI": {
+              "languages": [
+                "sl"
+              ],
+              "choice": "all"
+            },
+            "ES": {
+              "languages": [
+                "es"
+              ],
+              "choice": "all"
+            },
+            "SE": {
+              "languages": [
+                "sv"
+              ],
+              "choice": "all"
+            }
+          }
+        }
+      },
+      "meta": {
+        "status": "planned",
+        "proof": "P",
+        "source": "https://eur-lex.europa.eu/eli/reg/2025/2439/oj",
+        "verifiedOn": "2026-11-30",
+        "extraSources": [
+          "https://eur-lex.europa.eu/eli/reg/2024/2865/oj",
+          "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02008R1272-20241210",
+          "https://data.consilium.europa.eu/doc/document/PE-48-2026-REV-1/en/pdf"
+        ],
+        "trigger": {
+          "act": "omnibus VI chimie COM(2025) 531, PE-CONS 48/1/26 REV 1 signe le 2026-11-25",
+          "calculation": "entree en vigueur (publication au JO + 20 jours) + 18 mois, art. 6(2) et art. 4(a) de l'omnibus",
+          "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0531(COD)"
+        }
+      }
+    },
+    {
+      "id": "eu-detergents-art20-offre-distance",
+      "version": 1,
+      "obligation": "clp",
+      "jurisdiction": "EU",
+      "base": "destination",
+      "channels": [
+        "online"
+      ],
+      "validFrom": "2029-09-23",
+      "validTo": null,
+      "selection": {
+        "all": [
+          {
+            "attribute": "detergent",
+            "values": [
+              true
+            ]
+          }
+        ]
+      },
+      "countries": [
+        "AT",
+        "BE",
+        "BG",
+        "HR",
+        "CY",
+        "CZ",
+        "DK",
+        "EE",
+        "FI",
+        "FR",
+        "DE",
+        "GR",
+        "HU",
+        "IE",
+        "IT",
+        "LV",
+        "LT",
+        "LU",
+        "MT",
+        "NL",
+        "PL",
+        "PT",
+        "RO",
+        "SK",
+        "SI",
+        "ES",
+        "SE"
+      ],
+      "productData": [
+        {
+          "attribute": "detergent",
+          "type": "boolean",
+          "required": true,
+          "source": "merchant"
+        },
+        {
+          "attribute": "detergent_traceability",
+          "type": "text",
+          "required": true,
+          "source": "manufacturer"
+        },
+        {
+          "attribute": "detergent_ufi",
+          "type": "text",
+          "required": true,
+          "source": "manufacturer"
+        },
+        {
+          "attribute": "detergent_manufacturer",
+          "type": "text",
+          "required": true,
+          "source": "manufacturer"
+        },
+        {
+          "attribute": "detergent_importer",
+          "type": "text",
+          "required": false,
+          "source": "manufacturer"
+        },
+        {
+          "attribute": "detergent_product_name",
+          "type": "text",
+          "required": false,
+          "source": "merchant"
+        },
+        {
+          "attribute": "detergent_instructions",
+          "type": "text",
+          "required": false,
+          "source": "manufacturer"
+        },
+        {
+          "attribute": "detergent_professional_use",
+          "type": "boolean",
+          "required": true,
+          "source": "merchant",
+          "default": false
+        },
+        {
+          "attribute": "detergent_constituents",
+          "type": "list",
+          "required": false,
+          "source": "merchant",
+          "values": [
+            "phosphates:lt5",
+            "phosphates:5to15",
+            "phosphates:15to30",
+            "phosphates:30plus",
+            "phosphonates:lt5",
+            "phosphonates:5to15",
+            "phosphonates:15to30",
+            "phosphonates:30plus",
+            "anionic_surfactants:lt5",
+            "anionic_surfactants:5to15",
+            "anionic_surfactants:15to30",
+            "anionic_surfactants:30plus",
+            "cationic_surfactants:lt5",
+            "cationic_surfactants:5to15",
+            "cationic_surfactants:15to30",
+            "cationic_surfactants:30plus",
+            "amphoteric_surfactants:lt5",
+            "amphoteric_surfactants:5to15",
+            "amphoteric_surfactants:15to30",
+            "amphoteric_surfactants:30plus",
+            "non_ionic_surfactants:lt5",
+            "non_ionic_surfactants:5to15",
+            "non_ionic_surfactants:15to30",
+            "non_ionic_surfactants:30plus",
+            "oxygen_based_bleaching_agents:lt5",
+            "oxygen_based_bleaching_agents:5to15",
+            "oxygen_based_bleaching_agents:15to30",
+            "oxygen_based_bleaching_agents:30plus",
+            "chlorine_based_bleaching_agents:lt5",
+            "chlorine_based_bleaching_agents:5to15",
+            "chlorine_based_bleaching_agents:15to30",
+            "chlorine_based_bleaching_agents:30plus",
+            "edta_and_salts:lt5",
+            "edta_and_salts:5to15",
+            "edta_and_salts:15to30",
+            "edta_and_salts:30plus",
+            "nta_and_salts:lt5",
+            "nta_and_salts:5to15",
+            "nta_and_salts:15to30",
+            "nta_and_salts:30plus",
+            "phenols_and_halogenated_phenols:lt5",
+            "phenols_and_halogenated_phenols:5to15",
+            "phenols_and_halogenated_phenols:15to30",
+            "phenols_and_halogenated_phenols:30plus",
+            "paradichlorobenzene:lt5",
+            "paradichlorobenzene:5to15",
+            "paradichlorobenzene:15to30",
+            "paradichlorobenzene:30plus",
+            "aromatic_hydrocarbons:lt5",
+            "aromatic_hydrocarbons:5to15",
+            "aromatic_hydrocarbons:15to30",
+            "aromatic_hydrocarbons:30plus",
+            "aliphatic_hydrocarbons:lt5",
+            "aliphatic_hydrocarbons:5to15",
+            "aliphatic_hydrocarbons:15to30",
+            "aliphatic_hydrocarbons:30plus",
+            "halogenated_hydrocarbons:lt5",
+            "halogenated_hydrocarbons:5to15",
+            "halogenated_hydrocarbons:15to30",
+            "halogenated_hydrocarbons:30plus",
+            "soap:lt5",
+            "soap:5to15",
+            "soap:15to30",
+            "soap:30plus",
+            "zeolites:lt5",
+            "zeolites:5to15",
+            "zeolites:15to30",
+            "zeolites:30plus",
+            "polycarboxylates:lt5",
+            "polycarboxylates:5to15",
+            "polycarboxylates:15to30",
+            "polycarboxylates:30plus"
+          ]
+        },
+        {
+          "attribute": "detergent_constituent_classes",
+          "type": "list",
+          "required": false,
+          "source": "merchant",
+          "values": [
+            "enzymes",
+            "micro_organisms",
+            "optical_brighteners",
+            "perfumes"
+          ]
+        },
+        {
+          "attribute": "detergent_preservatives",
+          "type": "list",
+          "required": false,
+          "source": "manufacturer"
+        },
+        {
+          "attribute": "detergent_fragrance_allergens",
+          "type": "list",
+          "required": false,
+          "source": "manufacturer"
+        },
+        {
+          "attribute": "detergent_shelf_life",
+          "type": "text",
+          "required": false,
+          "source": "manufacturer"
+        },
+        {
+          "attribute": "detergent_food_contact_assessed",
+          "type": "boolean",
+          "required": true,
+          "source": "merchant",
+          "default": false
+        },
+        {
+          "attribute": "detergent_category",
+          "type": "choice",
+          "required": true,
+          "source": "merchant",
+          "default": "autre",
+          "values": [
+            "lessive",
+            "lave_vaisselle",
+            "surfaces",
+            "autre"
+          ]
+        },
+        {
+          "attribute": "detergent_dosage",
+          "type": "text",
+          "required": false,
+          "source": "manufacturer"
+        },
+        {
+          "attribute": "detergent_wash_loads",
+          "type": "number",
+          "required": false,
+          "source": "manufacturer"
+        },
+        {
+          "attribute": "detergent_data_carrier",
+          "type": "file",
+          "required": false,
+          "source": "manufacturer"
+        },
+        {
+          "attribute": "detergent_unique_product_identifier",
+          "type": "text",
+          "required": false,
+          "source": "manufacturer"
+        }
+      ],
+      "conditions": [
+        {
+          "id": "support-ou-identifiant",
+          "then": [
+            {
+              "attribute": "detergent_data_carrier",
+              "minItems": 1
+            }
+          ],
+          "severity": "refuse",
+          "unless": [
+            {
+              "attribute": "detergent_unique_product_identifier",
+              "minItems": 1
+            }
+          ]
+        },
+        {
+          "id": "dosage-grand-public",
+          "then": [
+            {
+              "attribute": "detergent_dosage",
+              "minItems": 1
+            }
+          ],
+          "severity": "refuse",
+          "when": [
+            {
+              "attribute": "detergent_category",
+              "values": [
+                "lessive",
+                "lave_vaisselle",
+                "surfaces"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "lavages-lessive",
+          "then": [
+            {
+              "attribute": "detergent_wash_loads",
+              "min": 1
+            }
+          ],
+          "severity": "refuse",
+          "when": [
+            {
+              "attribute": "detergent_category",
+              "values": [
+                "lessive"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "micro-organismes-conservation",
+          "then": [
+            {
+              "attribute": "detergent_shelf_life",
+              "minItems": 1
+            }
+          ],
+          "severity": "refuse",
+          "when": [
+            {
+              "attribute": "detergent_constituent_classes",
+              "values": [
+                "micro_organisms"
+              ]
+            }
+          ]
+        }
+      ],
+      "display": {
+        "placements": [
+          "product_page"
+        ],
+        "textRef": "detergent-bloc-etiquette",
+        "languages": {
+          "byCountry": {
+            "AT": {
+              "languages": [
+                "de"
+              ],
+              "choice": "all"
+            },
+            "BE": {
+              "languages": [
+                "fr",
+                "nl",
+                "de"
+              ],
+              "choice": "all"
+            },
+            "BG": {
+              "languages": [
+                "bg"
+              ],
+              "choice": "all"
+            },
+            "HR": {
+              "languages": [
+                "hr"
+              ],
+              "choice": "all"
+            },
+            "CY": {
+              "languages": [
+                "el"
+              ],
+              "choice": "all"
+            },
+            "CZ": {
+              "languages": [
+                "cs"
+              ],
+              "choice": "all"
+            },
+            "DK": {
+              "languages": [
+                "da"
+              ],
+              "choice": "all"
+            },
+            "EE": {
+              "languages": [
+                "et"
+              ],
+              "choice": "all"
+            },
+            "FI": {
+              "languages": [
+                "fi",
+                "sv"
+              ],
+              "choice": "all"
+            },
+            "FR": {
+              "languages": [
+                "fr"
+              ],
+              "choice": "all"
+            },
+            "DE": {
+              "languages": [
+                "de"
+              ],
+              "choice": "all"
+            },
+            "GR": {
+              "languages": [
+                "el"
+              ],
+              "choice": "all"
+            },
+            "HU": {
+              "languages": [
+                "hu"
+              ],
+              "choice": "all"
+            },
+            "IE": {
+              "languages": [
+                "en"
+              ],
+              "choice": "all"
+            },
+            "IT": {
+              "languages": [
+                "it"
+              ],
+              "choice": "all"
+            },
+            "LV": {
+              "languages": [
+                "lv"
+              ],
+              "choice": "all"
+            },
+            "LT": {
+              "languages": [
+                "lt"
+              ],
+              "choice": "all"
+            },
+            "LU": {
+              "languages": [
+                "de",
+                "fr"
+              ],
+              "choice": "one"
+            },
+            "MT": {
+              "languages": [
+                "mt",
+                "en"
+              ],
+              "choice": "all"
+            },
+            "NL": {
+              "languages": [
+                "nl"
+              ],
+              "choice": "all"
+            },
+            "PL": {
+              "languages": [
+                "pl"
+              ],
+              "choice": "all"
+            },
+            "PT": {
+              "languages": [
+                "pt"
+              ],
+              "choice": "all"
+            },
+            "RO": {
+              "languages": [
+                "ro"
+              ],
+              "choice": "all"
+            },
+            "SK": {
+              "languages": [
+                "sk"
+              ],
+              "choice": "all"
+            },
+            "SI": {
+              "languages": [
+                "sl"
+              ],
+              "choice": "all"
+            },
+            "ES": {
+              "languages": [
+                "es"
+              ],
+              "choice": "all"
+            },
+            "SE": {
+              "languages": [
+                "sv"
+              ],
+              "choice": "all"
+            }
+          }
+        }
+      },
+      "meta": {
+        "status": "planned",
+        "proof": "P",
+        "source": "https://eur-lex.europa.eu/eli/reg/2026/405/oj",
+        "verifiedOn": "2026-11-30",
+        "extraSources": [
+          "https://publications.europa.eu/resource/celex/32026R0405"
+        ]
+      }
+    },
+    {
+      "id": "eu-gpsr-art19-offre-distance",
+      "version": 1,
+      "obligation": "clp",
+      "jurisdiction": "EU",
+      "base": "destination",
+      "channels": [
+        "online"
+      ],
+      "validFrom": "2024-12-13",
+      "validTo": null,
+      "selection": {
+        "all": [
+          {
+            "attribute": "gpsr_enabled",
+            "values": [
+              true
+            ]
+          }
+        ]
+      },
+      "countries": [
+        "AT",
+        "BE",
+        "BG",
+        "HR",
+        "CY",
+        "CZ",
+        "DK",
+        "EE",
+        "FI",
+        "FR",
+        "DE",
+        "GR",
+        "HU",
+        "IE",
+        "IT",
+        "LV",
+        "LT",
+        "LU",
+        "MT",
+        "NL",
+        "PL",
+        "PT",
+        "RO",
+        "SK",
+        "SI",
+        "ES",
+        "SE"
+      ],
+      "productData": [
+        {
+          "attribute": "gpsr_enabled",
+          "type": "boolean",
+          "required": true,
+          "source": "merchant"
+        },
+        {
+          "attribute": "gpsr_manufacturer_name",
+          "type": "text",
+          "required": true,
+          "source": "manufacturer"
+        },
+        {
+          "attribute": "gpsr_manufacturer_postal_address",
+          "type": "text",
+          "required": true,
+          "source": "manufacturer"
+        },
+        {
+          "attribute": "gpsr_manufacturer_electronic_address",
+          "type": "text",
+          "required": true,
+          "source": "manufacturer"
+        },
+        {
+          "attribute": "gpsr_manufacturer_outside_eu",
+          "type": "boolean",
+          "required": true,
+          "source": "merchant",
+          "default": false
+        },
+        {
+          "attribute": "gpsr_responsible_person",
+          "type": "text",
+          "required": false,
+          "source": "merchant"
+        },
+        {
+          "attribute": "gpsr_safety_information",
+          "type": "text",
+          "required": false,
+          "source": "manufacturer"
+        }
+      ],
+      "conditions": [
+        {
+          "id": "personne-responsable-ue",
+          "then": [
+            {
+              "attribute": "gpsr_responsible_person",
+              "minItems": 1
+            }
+          ],
+          "severity": "refuse",
+          "when": [
+            {
+              "attribute": "gpsr_manufacturer_outside_eu",
+              "values": [
+                true
+              ]
+            }
+          ]
+        }
+      ],
+      "display": {
+        "placements": [
+          "product_page"
+        ],
+        "textRef": "gpsr-bloc"
+      },
+      "meta": {
+        "status": "active",
+        "proof": "P",
+        "source": "https://eur-lex.europa.eu/eli/reg/2023/988/oj",
+        "verifiedOn": "2026-11-30"
+      }
+    }
+  ],
+  "templates": [],
+  "pending": [],
+  "texts": {
+    "clp-bloc-danger": {
+      "en": "Hazard information",
+      "de": "Gefahrenhinweise",
+      "nl": "Informatie over gevaren",
+      "sv": "Information om faror",
+      "fr": "Informations sur les dangers"
+    },
+    "detergent-bloc-etiquette": {
+      "en": "Detergent label information",
+      "de": "Kennzeichnung des Wasch- und Reinigungsmittels",
+      "nl": "Etiket van het was- of reinigingsmiddel",
+      "sv": "Märkning av tvätt- och rengöringsmedel",
+      "fr": "Étiquetage du détergent"
+    },
+    "gpsr-bloc": {
+      "en": "Product safety information",
+      "de": "Informationen zur Produktsicherheit",
+      "nl": "Informatie over productveiligheid",
+      "sv": "Information om produktsäkerhet",
+      "fr": "Informations sur la sécurité du produit"
+    }
+  },
+  "containers": {},
+  "hash": "05026f3087e40c472ca9d5b2177ec34ca3377f1e9ec33a9216e161c7b29d5d39"
+}
