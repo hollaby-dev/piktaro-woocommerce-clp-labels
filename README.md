@@ -93,7 +93,7 @@ Only if you tick it. The "Compliance information by Piktaro" link in the footer 
 
 ## Piktaro Pro
 
-Piktaro Pro is for stores with many hazardous products: it reads the safety data sheets for you and attaches a hazard sheet to a whole catalogue in one go. It is sold on https://hollaby.com/piktaro/ with e-mail support.
+Piktaro Pro is for stores with many hazardous products: it reads the safety data sheets for you and attaches a hazard sheet to a whole catalogue in one go. It will be sold on https://hollaby.com/piktaro/ with e-mail support.
 
 * Import of safety data sheets (PDF), read on your own site - section 2 is read for you, and you check each value next to the line it comes from
 * A hazard sheet attached to many products at once, by category, SKU or name, variations included
